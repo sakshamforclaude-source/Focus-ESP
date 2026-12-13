@@ -1,3 +1,11 @@
+---
+title: "Focus-esp"
+github: "https://github.com/sakshamforclaude-source/Focus-ESP"
+description: "A device that delivers a tiny hit whenever you scroll. This project is inspired by the Pavlov dog experiment. Behavior is learned when a neutral stimulus is repeatedly associated with another stimulus; it can eventually trigger a learned response. And as a teen who has spent most of his teenage life scrolling on Instagram, that makes the neural networks well....... more stubborn"
+created_at: "2026-10-26"
+total_time: "37h 17m"
+---
+
 [JOURNAL.md.md](https://github.com/user-attachments/files/34524393/JOURNAL.md.md)
 ---
 title: FocusESP
@@ -15,7 +23,12 @@ Simply, the idea is:
  me watch reel → app sees me watch reel → app sends signal to ESP and closes reel → ESP shocks me (yay)
 
 (Update: I figured out arrows.)
-## October 15, 2026: First Prototype
+
+# October 15, 2026: First Prototype
+<!-- fabricate:entry 2245 -->
+
+**First Prototype**
+
 
 Okay, so I decided to go the software side first because it's easier tbh, and I'm very lazy (and writing an entire Android application manually wasn't particularly appealing).
 
@@ -53,7 +66,12 @@ After that, I played with Usage Access and got screen time working for normal (n
 
 **Total time spent: 4 hours-ish**
 
-## October 16, 2026:
+![](https://fabricate.hackclub-assets.com/0171ba19c07e6af2e96d0bc901fe21e43fd06a270ac8038a08f3657d74d92a91/image-png/image.png)
+
+**Total time spent: 4h**
+
+# October 16, 2026
+<!-- fabricate:entry 2246 -->
 
 Then came the biggest challenge: YouTube Shorts and Instagram Reels blocking. My app was supposed to be able to block Shorts and Reels BUT THEY KEPT PLAYING idk whyy.
 
@@ -85,7 +103,10 @@ Still nothing worked.
 
 **Total time spent: 5h** (I remember starting at 2 pm and then "finishing" (quitting) around 7:15 pm.)
 
-## October 17, 2026:
+**Total time spent: 5h**
+
+# October 17, 2026
+<!-- fabricate:entry 2247 -->
 
 While working on the content restrictions, I decided to test whether the basic app-blocking mechanism actually worked. IT WORKEDDDDD!!!!!!!!!!!!!!!!!
 When I opened YouTube during a focus session, FocusESP sent me back to the home screen. When I stopped the focus session, YouTube became accessible again.
@@ -110,7 +131,8 @@ This was intended to prevent someone from simply restarting the application to b
 
 **Total time spent: 1h**
 
-## October 18, 2026:
+# October 18, 2026
+<!-- fabricate:entry 2248 -->
 
 I genuinely got bored of the black backgrounds and the buttons with white text. I decided to give the coding model a prompt to make the UI look prettier, and of course, IT BACKFIRED! The application ended up with black text on a dark, dark background. Reading anything was impossible.
 
@@ -133,7 +155,8 @@ I got this idea from the tabs on Chrome, but the tabs were not at the top; they 
 
 **Total time spent: 3h**
 
-## October 19, 2026:
+# October 19, 2026
+<!-- fabricate:entry 2249 -->
 
 I used the application for the rest of October 18, and the parts that did work worked flawlessly (Reels and Shorts blocking still didn't, see above). It actually helped me study for a few more minutes, but I saw another practical problem. I didn't want to simply have a button that said "Block Instagram" and another button that said "Disable blocking." I wanted to make a system that made it harder to give up on restrictions impulsively.
 
@@ -143,7 +166,10 @@ I wanted this behaviour for all three restrictions: YouTube Shorts, Instagram Re
 
 **Total time spent: 2 hours 47 minutes** (recorded with a stopwatch btw hehehe~)
 
-## October 20, 2026:
+**Total time spent: 2h 47m**
+
+# October 20, 2026
+<!-- fabricate:entry 2250 -->
 
 Today, I started on the feature I made the app for: the ESP32 integration. Earlier, there was just the ESP32 tab, which didn't do anything. I wanted the application to send a signal to the ESP32 whenever a predefined restriction was violated. I also wanted an ESP32 diagnostic board inside the application so that I could monitor the connection and check whether the commands were being received.
 
@@ -151,13 +177,17 @@ Since Reels and Shorts detection still doesn't work, the signal can currently on
 
 I also wanted to add AI integration to the goals tab of the application (this wasn't in my original feature list), but I decided it was too difficult and not worth adding before the essentials work, so I put it off for now.
 
-**Total time spent: 2h
-## October 26, 2026:
+**Total time spent: 2h**
+
+# October 26, 2026
+<!-- fabricate:entry 2330 -->
 
  I did research on rapid hole, and it didn't result in anything fruitful. I guess it was just a procrastination method for actually starting my exams, but I made this project online on a program of Hack Club called Fabricate. 
- **Total time spent: 1h**
 
-## November 4, 2026:
+**Total time spent: 1h**
+
+# November 4, 2026: Hardware reaserch
+<!-- fabricate:entry 2331 -->
 
 I'm TIRED OF IMPROVING THE APP SO I DID SOME HARDWARE REASERCH TODAY (note:i had my exams so i took a REALLLLLY LONG BREAK) I found out: what do I need to make a wearable watch wristband thingy to shock me whenever I watch reels? First of all, I have to make the app work. (We will see that later) secondly, I need to buy an ESP32-C3 mini because they are really small and really great for a wristband. After studying a little bit of electronics, I found out what kind of shocking device I could make that could be safe (ig) 
 oh gawd im so scared I READ SOME REDDIT POSTS THERE IS NO WAY IM DESIGNIING SOMETHING THAT SHOCKS ME NO WAYYY I DONT WANNA DIE 
@@ -165,15 +195,22 @@ I learned things about Git and GitHub, and I sent the Android focus ESP to GitHu
 so um change of plan igggg
  spent some time thinking and researching about this, and I have another idea now. We are going to make the same device with the same ESP32 outputs, but the only thing that is going to be changed is this: instead of making the device that shocks me, I'm going to be inspired by a rubber band. See, when you stretch a rubber band and let it go, it hurts. (REVOLUTIONAYY i know) we are going to be making a device like that, so what I'm going to do is I'm going to be using a push solenoid a very small version, by the way, because I don't want a wrist device to be tall. I want it to be sleek and cool, right? That's the plan I have, to be honest. I've been thinking a lot about how I'm going to make that, and a magnet seems to be cool, but I don't know how I'm going to fit a solenoid in such a small space. I tried sketching a lot of things, but YEAH NO LUCK IG 
  I just thought about "things" for some time, and I made a model in FreeCAD. Let me tell you how it works. 
- This is a screenshot of the model in Paint. The blue part is a rigid part that is fixed. You exert a force F upward on the elastic material, and then you release the force. When you exert a force from A to B, some mechanical or elastic energy is stored in the body, and then you release it, and the force goes to the hand. I'm so smart I tried using a pen, you know like the back of the pen I fixed it to the table with the help of a tape, and then I pulled the pen up and then I released it. So much impulse was generated.![[Screenshot 2026-11-07 145032.png|677]]
+ This is a screenshot of the model in Paint. The blue part is a rigid part that is fixed. You exert a force F upward on the elastic material, and then you release the force. When you exert a force from A to B, some mechanical or elastic energy is stored in the body, and then you release it, and the force goes to the hand. I'm so smart I tried using a pen, you know like the back of the pen I fixed it to the table with the help of a tape, and then I pulled the pen up and then I released it. So much impulse was generated.
+
+![](https://fabricate.hackclub-assets.com/71fda81f70fcefdb5d951125ce85ec035aa975b7a400a79a2f48ce28b79de323/image-png/image.png)
+
  and letssss gooooooooooooo
 Now the only that is left is to - Determine if 3D-printed plastic material is elastic enough for the prototype to work.
 - Write the code for the ESP32.
 - Fix focus ESP and make it better to detect if it works for YouTube Shorts and Instagram Reels.
  - model the wrist band completely inside of free cad 
 and it will be done YAYAYAYYAYAYAYYAYAYAAYAYAY time to make focus esp better
-**Total time spent: 2h** 
-## November 7, 2026:
+
+**Total time spent: 2h**
+
+# November 7, 2026
+<!-- fabricate:entry 2349 -->
+
  now, um I kind of procrastinated for the last few days on making focus ESP better because vibe coding isn't exactly appealing. But see, I have a plan. What I'm going to do is:
 
 1. I'm going to go on GitHub and search up short blockers.
@@ -256,4 +293,104 @@ So the detector DID find both signals on a real Reels screen. It just refused to
 - regression tests on the real decision path, then build
 
 I sent DeepSeek the bug-fix prompt for this. AND TADAA IT WORKSSSSSSSS LETS GOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO the reels are blocked the stories and messages stayyy intact YAYAYAYAYAYYAYAYAYAYAYAYAYA
-**Total time spent: 5h** 
+
+**Total time spent: 5h**
+
+# November 8, 2026: November 8, 2026
+<!-- fabricate:entry 2393 -->
+
+After thinking a lot about how the mechanism should work, I came up with a great idea.
+
+I noticed that my earlier design looks eerily similar to a bobby pin. SO THAT IS WHERE WE GOT THE INSPIRATION FROM!
+
+When you take a bobby pin, stretch it to a length, L, and release it, it returns to its original position. IT KIND OF HURTS!
+
+SO I thought a lot, and for the mechanism of the click, I imagined a rotating platform with a plastic piece that slowly increases in length (so that the piece doesn't stop or go over the bobby pin). It slides under the bobby pin and lifts it to L. When it's time to release it, the plastic piece rotates and lets the bobby pin fall onto the skin or something, which will hurt.
+
+GAWD, WHY IS THIS SO HARD TO EXPLAIN? LET ME MAKE A SKETCH.
+
+EXACTLY THAT.
+
+![](https://fabricate.hackclub-assets.com/23bfbaf4637805a89dd0150405ae9410d25b2db4bc31e2a93a4c4cdb65314dcd/image-png/image.png)
+So i learnt CAD IN FREE-CAD FOR ABOUT AN HOUR
+
+**Total time spent: 30m**
+
+# December 10, 2026: PCB design learning and trying(im awful at titles)
+<!-- fabricate:entry 5856 -->
+
+## December 10 2026:
+
+![](https://fabricate.hackclub-assets.com/78fd11f6c9f1bbf71e1a27f4b29b2ab96616cd21b89c5d909ab8594f8c5c8b99/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/ee1a7c076be8077c8414b4d36ed26fbec19f741ac0c59c5f74669e6d95fc6aab/image-png/image.png)
+***"After procastinating for about 4 weeks on] this project ive realised making the boobby pin structure is HARD really hard during the month I TRIED MY BEST to think of the design to you know make the project but yeah so came up with another solution. I will make changes in the Android app later, but when there's a signal into the ESP32, there will be a coin vibrating motor and a buzzer. They will buzz and vibrate at the same time to be as annoying as possible. If I use Instagram Reel or something, till I close Instagram Reel, the buzzer will buzz, and it will vibrate. That is what I'm going to do. Today, I promise to make a PCB(i've no idea how to do so), make a cad design for the 3d model (that is not tooo bulkyyy)and looks good and SUMBIT THIS peice of procastination once it for all OKAY MAYBE NOT TODAYY ill give myself a week that seems fair BUT IVE TO LEARN PCB DESIGNING TODAYYYYY ITSELF AND MAKE A PCBB .AND YES OBVIUOSLY I decided all this at 7 p.m. HAHAHAHAHHAAH"***
+
+i kinda said that 2 days ago Its not like i procastinatedd lemme tell you what i did 
+
+The first problem was that I genuinely had no idea what skills I needed. I knew what a PCB was, I knew what a transistor was (sort of), and I had used a few electronic components before, but designing an actual PCB was a completely different thing.
+I asked ChatGPT what I needed to learn to design a schematic and then convert it into a PCB.(and to no suprise it was so muchhh)
+The plan was to use KiCad.(BEACAUSE IT SOUNED SO COOL)
+The initial architecture was:
+
+- ESP32 development board as the controller.
+- Vibration motor for haptic feedback.
+- Active buzzer for sound.
+- Transistor/MOSFET driver to control the outputs.
+- Flyback diode to protect the motor driver.
+- Resistors for the switching circuit.
+- Battery to power the device.
+I also learned about the difference between a schematic and an actual PCB.? all of that nerd things
+AnywayS, I made a learning plan instead of watching a 12-hour KiCad tutorial and pretending that I was being productive.
+The idea was to learn each feature immediately before using it. (A REALLY REALLY BAD IDEA SO LIKE I WATCHED A TUTORIAL ON KICAD GOT INTIMIDATED BY IT AND QUIT)
+HAHAHAHA
+Next day in school i got a lot of free periods so i decided to be a loner instead of playing "MAFIA" for the entire dayyy
+I found a good tutorial and i decided to copy the entire thing basically step to step and i understood how the process works
+Then i reaserched on what components to use (and YES BY REASERCH I MEAN ASKING CLAUDE)
+decided on Seeed XIAO ESP32-C6 etc etc
+Then i got tired and i slept
+SO TODAYYYYYYYYYY was the dayyyy i decided to do my best 
+IN SCHOOL I WAS DESIGNING THE SCHEMATIC ANDDDDDDD ME BEING THE GENIUS I AM THOUGHT that i cant overlap wires so i spend A HEAVYY AMOUNT OF TIMEEE JUST THINKING TO MAKE THE SCHEMATIC
+once i made it i sent it to chatgpt (I WAS SO SO SO PROUD OF MYSELF ) BUTTT GUESS WHAT 10 ERRORS then after like 3 hours of sorting and adding components I FIGURED OUT U CAN OVERLAP WIRES arghhh then after some more debugging i made the gernal schematic THEN IT WAS TIME TO Put actual components in it 
+Initially, I was looking at the ESP32-C6 module footprint, but then I realised that I was using the wrong thing.I wasn't designing a bare ESP32 module. I was using the Seeed XIAO ESP32-C6 development board.This meant that I needed the actual Seeed XIAO ESP32-C6 schematic symbol and footprint, not a generic ESP32-C6 module footprint.I went looking for Seeed's official KiCad libraries.AND THEN KICAD DECIDED TO MAKE MY LIFE DIFFICULT.
+I was selecting the wrong directory level while trying to import the libraries. I was basically pointing KiCad towards the folder containing the library rather than the actual library file.
+After figuring that out, I managed to get the correct library loaded.
+The footprint I needed was:
+`Seeed_Studio_XIAO_Series:XIAO-ESP32-C6-SMD`
+This was important because the XIAO has a very specific physical layout. Its pads, dimensions, USB-C connector and antenna location all need to match the real board.
+I also learned that using a development board doesn't mean that I can completely ignore its antenna. AND THATTTT ANTENNAAAAAA COMES TO PLAYY A BIG PART LATER then i saw MY SCHEMATIC IS WRONGG AND IT WAS ALWAYS THE STUPID TRANSISITORS SO I DECIDED TO LEARN IT (I was using a NPN transistor before the motor and the buzzer btw )
+After exactly 1 hour and 29 minutes i figured it out (i timed it )
+THEN CAME FINDING THE FOOTPRINTS FOR THE LOVE OF GOD I COULDNT find a good small active buzzer So i "simplfied" the project and removed the buzzer
+The selected vibration motor was:
+**Vybronics VCLP1020B002L**
+Its specifications were approximately:
+- Diameter: 10 mm.
+- Thickness: 2.1 mm
+- Rated voltage: 3 V.
+- Maximum operating voltage: 3.5 V.
+- Rated current: 30 mA.
+- Maximum startup current: 80 mA.
+I also needed a suitable MOSFET. I looked at the DMN2058U initially, and eventually moved towards the AO3400A. And the diode i selected was Nexperia PMEG2010ER
+Now I encountered another problem. I couldn't find a proper footprint for the vibration motor.I kept asking GPT whether I needed to create a footprint for the motor itself
+Eventually, after a embarrassing amount of time I understood that the motor was not going to be soldered directly onto the PCB. It had two flexible wires, and the motor itself would be mounted separately inside the enclosure.So I didn't need a footprint representing the entire motor.I needed a physical connection for its two wires. So i decided to use a two-pin connector.
+I added a generic two-pin connector symbol, `Connector_Generic:Conn_01x02`, to the schematic and connected it to the two motor terminals.
+The actual motor symbol remained `Motor:Motor_DC`, without a PCB footprint.
+The connector would receive the footprint. and after a lot of reaserching I selected a JST-SH connector for the motor. The intended footprint was:`Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal`It was a two-pin, 1.0 mm-pitch connector. REALLY BIG CONNECTOR BTW. Now the circuit itself needed to be corrected.I was using the AO3400A as a low-side switch.
+At this stage, I had also added two resistors.
+R3 was the series gate resistor , while R5 was supposed to be the gate pull-down resistor.
+BUT I MANAGED TO PUT THE PULL-DOWN RESISTOR IN THE WRONG PLACE.i NAMED them "transistor save" and "transistor drain"
+The two resistors were:
+- R3: 330 Ω.
+- R5: 100 kΩ.    
+I calculated the 330 Ω value using Ohm's law:
+$R=\frac{3.3}{0.010}=330\ \Omega$   
+For the 100 kΩ pull-down:
+$I=\frac{3.3}{100000}=33\ \mu A$  
+I then had to choose footprints for both resistors.
+I selected the 0603 hand-solder version:
+`Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder`
+This footprint has larger pads than the ordinary 0603 footprint, making it easier to solder manually. Then another mistake appeared during my conversation with gpt : the motor was connected directly to battery positive, BUT A FULLY CHARGED LIPO BATTERY CAN REACH 4.2 V, and my motor's maximum operating voltage is 3.5 V, so I had been quietly planning to overvolt the one component I'd spent the evening carefully choosing. I looked into using the XIAO's regulated `3V3_OUT` supply instead, and was initially confused because I thought this meant connecting the motor directly to the ESP32, AND IVE EBEEN WARNED ABOUT TJHAT SVERAL TIMES
+then after a bit of reaserch the motor moved to `3V3_OUT`, the MOSFET kept doing the switching, and everyone was happy.t 10:56 PM I looked at the schematic and declared it FINISHED. I was so proud. I was so wrong. THE FLYBACK DIODE WAS BACKWARDS. Pin 1 is the cathode and pin 2 is the anode, and I had wired them the other way OBVIOUSLYYY.Then came THE BATTERY. I wanted the Adafruit 1578, but getting it in India looked like it would require a small miracle, so I compared the SafeLith 602535, NS Smart 500 mAh, HONCELL HCP602535ZC, KP-402535, Probots 502248P and the Adafruit again, as if it would suddenly become available out of guilt. I ended up with a 5 mm Probots 500 mAh LiPo, 51 × 22 × 5 mm, with a protection circuit that the seller CLAIMS exists (I am choosing to trust a product listing, which is a sentence that has never ended well for anyone). The listing also recommends a 0.2C discharge rate, about 100 mA, and I still don't know the actual peak current it can handle, so right now there's a real chance my battery faints the moment the ESP32 turns on its Wi-Fi
+In the schematic I split it into BT1 for the battery and J2 for the connector, filled BT1 with every spec I could find, and left its footprint empty ON PURPOSE, making it the only intentionally empty thing in this whole project. J2 became a JST-PH `S2B-PH-SM4-TB` with a 2.0 mm pitch, which is different from the motor's 1.0 mm JST-SH, because apparently every connector in my life needs its own personality. AND THEN, AT 2:02 AM (a very normal and healthy time to be doing this), I PRESSED F8. AND IT DIDN'T WORK. Two reasons: BT1 had no footprint, which was the point, and KiCad couldn't find the XIAO library AGAIN, which was not the point. After fixing the library path and telling KiCad to leave the battery alone, I pressed F8 again and got ZERO WARNINGS. ZERO ERRORS. I would like to frame that report. All seven footprints showed up in PCB Editor: the XIAO, the AO3400A, the diode, "transistor save", "transistor drain", the motor connector and the battery connector. I HAD A PCB.. Well, I had seven components floating in a void but like thats a pcb 
+THENNN I started arranging the PCB components, and after being very proud, I sent that image to ChatGPT, and it absolutely humiliated me, saying I had to make way for the antenna.  REMEMBER WHEN I SAID THE ANTENNA WOULD PLAY A BIG PART LATER? THIS IS LATERAfter actually checking where the antenna was (bottom right, with USB-C facing up), I moved the XIAO to the edge, gave the board an L-shape with proper recesses, made sure the USB-C port and battery cable could actually be reached, and checked it in the 3D Viewer, where it looked like a real thing for the first time. then after a bit of work i slept. then YES i woke up At 1:35 PM and immediately got to work  I opened the board again and finally admitted what I said earlier: THE MOTOR CONNECTOR WAS WAY TOO BIG. For a wristband. So I got rid of it and decided to solder the motor wires straight onto two pads, which meant making my FIRST EVER CUSTOM FOOTPRINT. I was going to use through-hole pads, until I actually checked the motor manufacturer's drawing and found out the dimensions I'd been about to use were basically vibes. So I made two rectangular SMD pads, about 1.2 × 2.0 mm, 2.5 mm apart, and named the footprint `feet:vibrator` (SO PHUNNY) Considering I'd already named my resistors "transistor save" and "transistor drain", nobody should be surprised, and I will not be taking . I later renamed it `FocusESP:Motor_Wire_Pads_2x_P2.50mm` so it sounds like a grown-up made it. AND IT WORKED. Then I decided the motor pads should go on the back, changed the solder mask to the back, forgot to change the actual copper, and ended up with pads dressed for the back but living on the front. I fixed that, thought about how the motor would actually sit in the wristband. So I undid everything I had just done, which honestly sums up the entire day. At 4:57 PM I had a small crisis  specifically about which ground the motor was using, and I asked a question I already knew the answer to, so I'm not going to talk about it. I did rewire the MOSFET Source to the XIAO's GND to make routing cleaner, so it wasn't a total waste. At 5:20 PM I ran ERC and showed the report to Gemini: 19 errors, one from a duplicate battery symbol and eighteen from unused XIAO pins, which KiCad was very upset about. No-Connect flags calmed it down. At 5:44 PM I added a ground copper zone on the back, pressed B, and i didnt wanna make the pcb boundry so i made a big ahh rectangle around it I thought I had invented a copper leak. It gets clipped to the board edge. It was fine. . At 5:56 PM I ran DRC for the first time and got 34 VIOLATIONS, . Copper too close to the edge (0.365 mm when it wanted 0.5 mm, so close yet so far), silkscreen on top of pads, text too small, a dangling track, isolated copper, AND my brand-new motor pads were on the back copper layer while their tracks were on the front, so they weren't connected at all.  I moved the pads, rerouted everything and ran DRC(2): ZERO ERRORS, 32 warnings, and one dangling track that was 0.0662 mm long. ZERO POINT ZERO SIX SIX TWO MILLIMETRES. I spent longer trying to click on it than I spent learning transistors. Then DRC(3) brought back FOUR ERRORS because the pads had somehow gone back to the back layer, so I fixed the footprint AGAIN, and DRC(4) gave me ZERO ERRORS again with 31 warnings, 12 of which were isolated copper. I set `Remove islands` to `Always`, refilled, and NOTHING CHANGED. KiCad just looked at me. The setting was already on. The problem was what the zone was actually connected to, which is not something you want to find out at 7 PM. I deleted the front ground zone (THE ZONE, NOT THE WHOLE FRONT LAYER, I AM NOT THAT GUY) and DRC(7) came back at 7:38 PM with 0 errors and 20 warnings, which is a huge improvement and also still 20 warnings. THEN I SPENT ALMOST 4 HOURS TRYING TO SOLVE IT I COULDNTT SO I JUST GAVE UP CHATGPT TOLD ME TO DO SOMETHING THAT CREATED LIKE 24 MORE ERRORS and yeah i quit idkkkk no pcb design nowwwwwwww  Remember when I gave myself a week to make the PCB, the CAD model AND submit the whole thing? HAHAHAHAHAHA. . But two days ago I didn't know what a footprint was, and now I've made my own (named `feet:vibrator`), turned a schematic into an actual board. I STILL HAVE TO FINISH THE BOARD. BUT HOLY . THAT WAS A LOT OF ELECTRONICS.
+
+**Total time spent: 11h**
