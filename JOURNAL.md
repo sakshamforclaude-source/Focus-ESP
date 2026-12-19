@@ -3,7 +3,7 @@ title: "Focus-esp"
 github: "https://github.com/sakshamforclaude-source/Focus-ESP"
 description: "A device that delivers a tiny hit whenever you scroll. This project is inspired by the Pavlov dog experiment. Behavior is learned when a neutral stimulus is repeatedly associated with another stimulus; it can eventually trigger a learned response. And as a teen who has spent most of his teenage life scrolling on Instagram, that makes the neural networks well....... more stubborn"
 created_at: "2026-10-26"
-total_time: "43h 23m"
+total_time: "44h 42m"
 ---
 
 [JOURNAL.md.md](https://github.com/user-attachments/files/34524393/JOURNAL.md.md)
@@ -70,7 +70,7 @@ After that, I played with Usage Access and got screen time working for normal (n
 
 **Total time spent: 4h**
 
-# October 16, 2026
+# October 16, 2026: Yt shorts and reels
 <!-- fabricate:entry 2246 -->
 
 Then came the biggest challenge: YouTube Shorts and Instagram Reels blocking. My app was supposed to be able to block Shorts and Reels BUT THEY KEPT PLAYING idk whyy.
@@ -103,9 +103,11 @@ Still nothing worked.
 
 **Total time spent: 5h** (I remember starting at 2 pm and then "finishing" (quitting) around 7:15 pm.)
 
+![](https://fabricate.hackclub-assets.com/5072342100c799356e72c529295e2900f702b77fb79bf3ca991079050172b74e/image-png/image.png)
+
 **Total time spent: 5h**
 
-# October 17, 2026
+# October 17, 2026: content restrictions working
 <!-- fabricate:entry 2247 -->
 
 While working on the content restrictions, I decided to test whether the basic app-blocking mechanism actually worked. IT WORKEDDDDD!!!!!!!!!!!!!!!!!
@@ -129,14 +131,19 @@ I wanted the lock to persist even if the application was restarted.
 The coding agent subsequently worked on persisted session state, frozen blocking configurations and expiry handling.
 This was intended to prevent someone from simply restarting the application to bypass a hard-focus session. And I got it working beautifully.
 
+![](https://fabricate.hackclub-assets.com/960d986599e083a1524e7474a297792cd575ffeffe54e66f1ed9c9336d8a6b54/image-png/image.png)
+
 **Total time spent: 1h**
 
-# October 18, 2026
+# October 18, 2026: UI
 <!-- fabricate:entry 2248 -->
 
 I genuinely got bored of the black backgrounds and the buttons with white text. I decided to give the coding model a prompt to make the UI look prettier, and of course, IT BACKFIRED! The application ended up with black text on a dark, dark background. Reading anything was impossible.
 
 I then decided to move towards a blue-black colour scheme. I wanted something glossy, minimalistic, and with a polished appearance. I experimented with midnight navy, electric blue, ice blue, and cyan colour patterns. I just tried my best, BUT OF COURSE, there weren't consistent colours across backgrounds, buttons, headings, and labels. (HAHAHAHA VIBE CODING IS EASY THEY SAY)
+
+![](https://fabricate.hackclub-assets.com/39f59fce89a4710d4367175ece66ebd810a0b5e84cd05e39449c027583d69072/image-png/image.png)
+
 
 I eventually found some designs on Pinterest and Figma, made a Frankenstein of those designs, and I got it all consistent. It was looking really good.
 
@@ -155,7 +162,7 @@ I got this idea from the tabs on Chrome, but the tabs were not at the top; they 
 
 **Total time spent: 3h**
 
-# October 19, 2026
+# October 19, 2026: Hard mode
 <!-- fabricate:entry 2249 -->
 
 I used the application for the rest of October 18, and the parts that did work worked flawlessly (Reels and Shorts blocking still didn't, see above). It actually helped me study for a few more minutes, but I saw another practical problem. I didn't want to simply have a button that said "Block Instagram" and another button that said "Disable blocking." I wanted to make a system that made it harder to give up on restrictions impulsively.
@@ -166,7 +173,9 @@ I wanted this behaviour for all three restrictions: YouTube Shorts, Instagram Re
 
 **Total time spent: 2 hours 47 minutes** (recorded with a stopwatch btw hehehe~)
 
-**Total time spent: 2h 47m**
+![](https://fabricate.hackclub-assets.com/919cafdb2889b22f16059a6e6c2d986ff31ad3131d14514a927a8936c3bae116/image-png/image.png)
+
+**Total time spent: 2h 48m**
 
 # October 20, 2026
 <!-- fabricate:entry 2250 -->
@@ -179,10 +188,12 @@ I also wanted to add AI integration to the goals tab of the application (this wa
 
 **Total time spent: 2h**
 
-# October 26, 2026
+# October 26, 2026: FABRICATEEE CAME INTO THE PIC
 <!-- fabricate:entry 2330 -->
 
- I did research on rapid hole, and it didn't result in anything fruitful. I guess it was just a procrastination method for actually starting my exams, but I made this project online on a program of Hack Club called Fabricate. 
+I did research on rapid hole, and it didn't result in anything fruitful. I guess it was just a procrastination method for actually starting my exams, but I made this project online on a program of Hack Club called Fabricate.
+
+![](https://fabricate.hackclub-assets.com/39b522b7afa11791b0280cc215834c397d71170e5cab1be8ab243c7efb31a0bc/image-png/image.png)
 
 **Total time spent: 1h**
 
@@ -208,10 +219,10 @@ and it will be done YAYAYAYYAYAYAYYAYAYAAYAYAY time to make focus esp better
 
 **Total time spent: 2h**
 
-# November 7, 2026
+# November 7, 2026: QWEN
 <!-- fabricate:entry 2349 -->
 
- now, um I kind of procrastinated for the last few days on making focus ESP better because vibe coding isn't exactly appealing. But see, I have a plan. What I'm going to do is:
+now, um I kind of procrastinated for the last few days on making focus ESP better because vibe coding isn't exactly appealing. But see, I have a plan. What I'm going to do is:
 
 1. I'm going to go on GitHub and search up short blockers.
 2. I'm going to test a few of the short blockers and the blocker that works 
@@ -294,9 +305,11 @@ So the detector DID find both signals on a real Reels screen. It just refused to
 
 I sent DeepSeek the bug-fix prompt for this. AND TADAA IT WORKSSSSSSSS LETS GOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO the reels are blocked the stories and messages stayyy intact YAYAYAYAYAYYAYAYAYAYAYAYAYA
 
+![](https://fabricate.hackclub-assets.com/f2a0b24258e27cfbb67aeb0497381cd89a0d8c3d1d7e7cfce2c41a02aec2f074/image-png/image.png)
+
 **Total time spent: 5h**
 
-# November 8, 2026: November 8, 2026
+# November 8, 2026: THINKING
 <!-- fabricate:entry 2393 -->
 
 After thinking a lot about how the mechanism should work, I came up with a great idea.
@@ -431,6 +444,8 @@ I Just read a few more projects and their journals were so small im really sorry
 After that, I could not really find the MOSFET and the diode that I wanted, so I found their alternatives and did that. After that, I made an Excel sheet of the bill of materials, then I gave it to ChatGPT, and it made it. I said it to make it better, and then it did it. And then I started putting everything into GitHub, and when I synced up the bill of materials, it had an error, that is "The total row in your file says 6262.64, but the rows add up to 11667.94. Fabricate works the total out from the rows" told ChatGPT to fix it, and that's all for today. 
 
 ![](https://fabricate.hackclub-assets.com/0527ed099e376aa36c46e93aaf9284edabe3bc48115c450cd7a04483b6c197e4/image-png/image.png)
-also updated the readme of my github..also yeah whoever is the rewiwer PLEASEEEE HELP ME OUTT
+also updated the readme of my github..also yeah whoever is the rewiwer PLEASEEEE HELP ME OUTT i alsoo made a step filee for fabricate i didnt have the actual models for the electronics so i used geometric shapes as placement holders for the actual components ALSO UPLOADED THE FIRMWARE updated the README file with the schematic screenshot, the PCB screenshot, and the BOM table screenshot. I asked ChatGPT to generate an image of how the project would look when it is finished, and it generated it. I then uploaded it into my repository. 
 
-**Total time spent: 2h**
+![](https://fabricate.hackclub-assets.com/7339ebade2c2585c75c05e17cb2785f16ecaee3d8cdf35a702ffc850b192937f/image-png/FocusESP%20V1%20Open-Top%20Wearable%20Prototype.png)
+
+**Total time spent: 3h 18m**
