@@ -1,2 +1,1 @@
-# Foucs-Esp
-An Android app that detects whenever you scroll and sends a signal to an ESP32-C3 Mini to deliver us a tiny electrical shock
+A device that delivers a tiny hit whenever you scroll. This project is inspired by the Pavlov dog experiment. Behavior is learned when a neutral stimulus is repeatedly associated with another stimulus; it can eventually trigger a learned response. And as a teen who has spent most of his teenage life scrolling on Instagram, that makes the neural networks well....... more stubborn(started with an idea of giving a shock, then a mechanical hit, then finally a vibration. haha)
