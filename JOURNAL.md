@@ -177,7 +177,7 @@ I wanted this behaviour for all three restrictions: YouTube Shorts, Instagram Re
 
 **Total time spent: 2h 48m**
 
-# October 20, 2026
+# October 20, 2026: esp-32
 <!-- fabricate:entry 2250 -->
 
 Today, I started on the feature I made the app for: the ESP32 integration. Earlier, there was just the ESP32 tab, which didn't do anything. I wanted the application to send a signal to the ESP32 whenever a predefined restriction was violated. I also wanted an ESP32 diagnostic board inside the application so that I could monitor the connection and check whether the commands were being received.
@@ -185,6 +185,8 @@ Today, I started on the feature I made the app for: the ESP32 integration. Earli
 Since Reels and Shorts detection still doesn't work, the signal can currently only be triggered by whole-app blocking, not by the main "watch a reel" case. I got the ESP tab working on the first try but i couldn't really test it because i don't have the hardware
 
 I also wanted to add AI integration to the goals tab of the application (this wasn't in my original feature list), but I decided it was too difficult and not worth adding before the essentials work, so I put it off for now.
+
+![](https://fabricate.hackclub-assets.com/6e1af0a4f0a55de2b0af38ef5fb1463e399544aad07a4c89773410b7483b0f9f/image-png/image.png)
 
 **Total time spent: 2h**
 
