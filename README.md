@@ -1,1 +1,5 @@
 A device that delivers a tiny hit whenever you scroll. This project is inspired by the Pavlov dog experiment. Behavior is learned when a neutral stimulus is repeatedly associated with another stimulus; it can eventually trigger a learned response. And as a teen who has spent most of his teenage life scrolling on Instagram, that makes the neural networks well....... more stubborn(started with an idea of giving a shock, then a mechanical hit, then finally a vibration. haha)
+<img width="482" height="267" alt="image" src="https://github.com/user-attachments/assets/19c42b46-49c9-4055-8947-08c5c3a0fcce" />
+<img width="524" height="379" alt="image" src="https://github.com/user-attachments/assets/1eeef6ac-043f-4ed0-8813-a811ff3c3fb7" />
+<img width="1448" height="1086" alt="FocusESP V1 Open-Top Wearable Prototype" src="https://github.com/user-attachments/assets/d345a7b7-ee27-4928-b071-c6f285ac2ec1" />
+<img width="955" height="462" alt="image" src="https://github.com/user-attachments/assets/7d4f82cf-3a2d-4290-8465-59d4b7663aea" />
