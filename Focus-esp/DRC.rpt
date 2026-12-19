@@ -1,0 +1,96 @@
+** Drc report for Focus-esp.kicad_pcb **
+** Created on 2026-12-16T16:20:46 **
+** Report includes: Errors, Warnings **
+
+** Found 20 DRC violations **
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(50.5000 mm, 40.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7823 mm)
+    Rule: board setup constraints silk text height; warning
+    @(64.0245 mm, 52.8978 mm): Reference field of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 56.1138 mm): Pad 1 [unconnected-(U1-D0-Pad1)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 58.6538 mm): Pad 2 [unconnected-(U1-D1-Pad2)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 61.1938 mm): Pad 3 [unconnected-(U1-D2-Pad3)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 63.7338 mm): Pad 4 [unconnected-(U1-D3-Pad4)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 66.2738 mm): Pad 5 [unconnected-(U1-D4-Pad5)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 68.8137 mm): Pad 6 [unconnected-(U1-D5-Pad6)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.9125 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(57.7475 mm, 71.3538 mm): Pad 7 [unconnected-(U1-D6-Pad7)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 66.2738 mm): Pad 10 [unconnected-(U1-D9-Pad10)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 63.7338 mm): Pad 11 [unconnected-(U1-D10-Pad11)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 61.1938 mm): Pad 12 [Net-(Diode1-K)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 58.6538 mm): Pad 13 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 56.1138 mm): Pad 14 [unconnected-(U1-VBUS-Pad14)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 71.3538 mm): Pad 8 [unconnected-(U1-D7-Pad8)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.6925 mm, 72.2468 mm): Segment of U1 on F.Silkscreen
+    @(73.9125 mm, 68.8137 mm): Pad 9 [Net-(U1-D8)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(58.8175 mm, 72.2468 mm): Arc of U1 on F.Silkscreen
+    @(57.7475 mm, 71.3538 mm): Pad 7 [unconnected-(U1-D6-Pad7)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(72.7875 mm, 72.2468 mm): Arc of U1 on F.Silkscreen
+    @(73.9125 mm, 71.3538 mm): Pad 8 [unconnected-(U1-D7-Pad8)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(58.8175 mm, 55.0978 mm): Arc of U1 on F.Silkscreen
+    @(57.7475 mm, 56.1138 mm): Pad 1 [unconnected-(U1-D0-Pad1)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(72.7875 mm, 55.1018 mm): Arc of U1 on F.Silkscreen
+    @(73.9125 mm, 56.1138 mm): Pad 14 [unconnected-(U1-VBUS-Pad14)] of U1 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
