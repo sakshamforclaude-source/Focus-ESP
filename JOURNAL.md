@@ -3,7 +3,7 @@ title: "Focus-esp"
 github: "https://github.com/sakshamforclaude-source/Focus-ESP"
 description: "A device that delivers a tiny hit whenever you scroll. This project is inspired by the Pavlov dog experiment. Behavior is learned when a neutral stimulus is repeatedly associated with another stimulus; it can eventually trigger a learned response. And as a teen who has spent most of his teenage life scrolling on Instagram, that makes the neural networks well....... more stubborn"
 created_at: "2026-10-26"
-total_time: "37h 17m"
+total_time: "43h 23m"
 ---
 
 [JOURNAL.md.md](https://github.com/user-attachments/files/34524393/JOURNAL.md.md)
@@ -394,3 +394,43 @@ In the schematic I split it into BT1 for the battery and J2 for the connector, f
 THENNN I started arranging the PCB components, and after being very proud, I sent that image to ChatGPT, and it absolutely humiliated me, saying I had to make way for the antenna.  REMEMBER WHEN I SAID THE ANTENNA WOULD PLAY A BIG PART LATER? THIS IS LATERAfter actually checking where the antenna was (bottom right, with USB-C facing up), I moved the XIAO to the edge, gave the board an L-shape with proper recesses, made sure the USB-C port and battery cable could actually be reached, and checked it in the 3D Viewer, where it looked like a real thing for the first time. then after a bit of work i slept. then YES i woke up At 1:35 PM and immediately got to work  I opened the board again and finally admitted what I said earlier: THE MOTOR CONNECTOR WAS WAY TOO BIG. For a wristband. So I got rid of it and decided to solder the motor wires straight onto two pads, which meant making my FIRST EVER CUSTOM FOOTPRINT. I was going to use through-hole pads, until I actually checked the motor manufacturer's drawing and found out the dimensions I'd been about to use were basically vibes. So I made two rectangular SMD pads, about 1.2 × 2.0 mm, 2.5 mm apart, and named the footprint `feet:vibrator` (SO PHUNNY) Considering I'd already named my resistors "transistor save" and "transistor drain", nobody should be surprised, and I will not be taking . I later renamed it `FocusESP:Motor_Wire_Pads_2x_P2.50mm` so it sounds like a grown-up made it. AND IT WORKED. Then I decided the motor pads should go on the back, changed the solder mask to the back, forgot to change the actual copper, and ended up with pads dressed for the back but living on the front. I fixed that, thought about how the motor would actually sit in the wristband. So I undid everything I had just done, which honestly sums up the entire day. At 4:57 PM I had a small crisis  specifically about which ground the motor was using, and I asked a question I already knew the answer to, so I'm not going to talk about it. I did rewire the MOSFET Source to the XIAO's GND to make routing cleaner, so it wasn't a total waste. At 5:20 PM I ran ERC and showed the report to Gemini: 19 errors, one from a duplicate battery symbol and eighteen from unused XIAO pins, which KiCad was very upset about. No-Connect flags calmed it down. At 5:44 PM I added a ground copper zone on the back, pressed B, and i didnt wanna make the pcb boundry so i made a big ahh rectangle around it I thought I had invented a copper leak. It gets clipped to the board edge. It was fine. . At 5:56 PM I ran DRC for the first time and got 34 VIOLATIONS, . Copper too close to the edge (0.365 mm when it wanted 0.5 mm, so close yet so far), silkscreen on top of pads, text too small, a dangling track, isolated copper, AND my brand-new motor pads were on the back copper layer while their tracks were on the front, so they weren't connected at all.  I moved the pads, rerouted everything and ran DRC(2): ZERO ERRORS, 32 warnings, and one dangling track that was 0.0662 mm long. ZERO POINT ZERO SIX SIX TWO MILLIMETRES. I spent longer trying to click on it than I spent learning transistors. Then DRC(3) brought back FOUR ERRORS because the pads had somehow gone back to the back layer, so I fixed the footprint AGAIN, and DRC(4) gave me ZERO ERRORS again with 31 warnings, 12 of which were isolated copper. I set `Remove islands` to `Always`, refilled, and NOTHING CHANGED. KiCad just looked at me. The setting was already on. The problem was what the zone was actually connected to, which is not something you want to find out at 7 PM. I deleted the front ground zone (THE ZONE, NOT THE WHOLE FRONT LAYER, I AM NOT THAT GUY) and DRC(7) came back at 7:38 PM with 0 errors and 20 warnings, which is a huge improvement and also still 20 warnings. THEN I SPENT ALMOST 4 HOURS TRYING TO SOLVE IT I COULDNTT SO I JUST GAVE UP CHATGPT TOLD ME TO DO SOMETHING THAT CREATED LIKE 24 MORE ERRORS and yeah i quit idkkkk no pcb design nowwwwwwww  Remember when I gave myself a week to make the PCB, the CAD model AND submit the whole thing? HAHAHAHAHAHA. . But two days ago I didn't know what a footprint was, and now I've made my own (named `feet:vibrator`), turned a schematic into an actual board. I STILL HAVE TO FINISH THE BOARD. BUT HOLY . THAT WAS A LOT OF ELECTRONICS.
 
 **Total time spent: 11h**
+
+# December 15, 2026: Improved the pcb
+<!-- fabricate:entry 6405 -->
+
+so i kinda tried the problem again turns out u've to add power symbols or somehting in the schematic so that is exactly what i did (i waas watching the tutorial again that i watched to use ki cad and i found out that)
+![](https://fabricate.hackclub-assets.com/8e6ab9e9664beee2d6a127690559ceb7932dbad0965df9c780f9f8a1b3604ee6/image-png/image.png)
+after thatttttt i re-routed the pcb and instead of the 80 millions errors like before about isolated copper fill
+
+![](https://fabricate.hackclub-assets.com/fdffb38ddc5bd71108080dd8e9dc269a703be40b799cbf7b37817beb34ec8565/image-png/image.png)
+i just got 1 and yea then i re-organised the pcb from this 
+
+![](https://fabricate.hackclub-assets.com/bb69ad301c6d3db240b401b55364f5b07e23f9205e5e64fc136152afb341b48d/image-png/Screenshot%202026-12-15%20215254.png)
+to this 
+![](https://fabricate.hackclub-assets.com/33ed31526874bcca23f064eaefa4367d48db8d019026d5e61ce1c989cbfca853/image-png/image.png)
+that too with almost no significant errors
+![](https://fabricate.hackclub-assets.com/8c784d0cd36e01e8f683701b5f051f2cfdd16956a6ea5e3546cad1a4996df1f9/image-png/image.png)
+and yeaa now we will design the orignal 3d model for the watch face thing and im thinking of adding the electricity idea back idk if i will and yeaaa byee
+
+**Total time spent: 2h**
+
+# December 16, 2026: Cad files
+<!-- fabricate:entry 6574 -->
+
+worked on the cad files...hate them. The watch is really bulky with about 40*30*16 as its volume. ARGH and lowkey losing hope of completeting this project tbh
+
+![](https://fabricate.hackclub-assets.com/8d0bb815d996e11b08b1b499acbde03fea9dda3eaa50adfbf120afe4cc9cedd2/image-png/image.png)
+
+**Total time spent: 2h 6m**
+
+# December 19, 2026: BOM
+<!-- fabricate:entry 6935 -->
+
+I Just read a few more projects and their journals were so small im really sorry for whoever is reading thiss ill keep them as short as i can from now on. But yeah its been 66 days since i started this project and ive been losing losing hope slowly DONT get me wrong i didnt think this would be easyy but its that when u do the same boring things again and again it kindaaa makes u bored and that is what happened today i was making a lid design for my focus esp watch And omg i re--changed the watch design like 3 times untill i decided the first one was good and yeaaaa then something happened with the screws and it was my last straw I dont wanna redesign the sameeee watvh again and again so ill just solder everything to the pcb then test it and then make it work. I decided that I will buy lots of cases until I find the perfect one. First, I'll buy one that is like 14 inches in depth. Then, if it's less than 16 inches, until I redesign and make a case that is worth making in metal, because I want my watch to be really, really premium then, after giving up on the CAD design, the next thing I did was find components and generate the BOM. The battery that I initially decided on was 5 mm. I could not find it anywhere. I had to join a waitlist on a website, so I kind of did not do that. I decided on a 6 mm one that I found on Amazon.
+
+After that, I could not really find the MOSFET and the diode that I wanted, so I found their alternatives and did that. After that, I made an Excel sheet of the bill of materials, then I gave it to ChatGPT, and it made it. I said it to make it better, and then it did it. And then I started putting everything into GitHub, and when I synced up the bill of materials, it had an error, that is "The total row in your file says 6262.64, but the rows add up to 11667.94. Fabricate works the total out from the rows" told ChatGPT to fix it, and that's all for today. 
+
+![](https://fabricate.hackclub-assets.com/0527ed099e376aa36c46e93aaf9284edabe3bc48115c450cd7a04483b6c197e4/image-png/image.png)
+also updated the readme of my github
+
+**Total time spent: 2h**
