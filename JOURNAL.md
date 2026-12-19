@@ -431,6 +431,6 @@ I Just read a few more projects and their journals were so small im really sorry
 After that, I could not really find the MOSFET and the diode that I wanted, so I found their alternatives and did that. After that, I made an Excel sheet of the bill of materials, then I gave it to ChatGPT, and it made it. I said it to make it better, and then it did it. And then I started putting everything into GitHub, and when I synced up the bill of materials, it had an error, that is "The total row in your file says 6262.64, but the rows add up to 11667.94. Fabricate works the total out from the rows" told ChatGPT to fix it, and that's all for today. 
 
 ![](https://fabricate.hackclub-assets.com/0527ed099e376aa36c46e93aaf9284edabe3bc48115c450cd7a04483b6c197e4/image-png/image.png)
-also updated the readme of my github
+also updated the readme of my github..also yeah whoever is the rewiwer PLEASEEEE HELP ME OUTT
 
 **Total time spent: 2h**
